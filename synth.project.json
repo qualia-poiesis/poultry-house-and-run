@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "poultry-house-and-run",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/poultry-house-and-run",
+  "entry_source": "source/poultry-house-and-run.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
