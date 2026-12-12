@@ -114,7 +114,7 @@ part:nest a made:NestBox , made:Component ;
     rdfs:label "Nest"@en ;
     made:jointKind "fixed" .
 
-part:hen_0 a made:Hen , made:Component ;
+part:hen_0 a poiesis:HenSocketRole , made:Component ;
     rdfs:label "Hen"@en ;
     made:jointKind "fixed" .
 
