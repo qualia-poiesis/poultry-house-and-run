@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 70400,
-    "path": "\\\\?\\C:\\github\\poiesis\\poultry-house-and-run\\dist\\poultry-house-and-run.10d",
+    "path": "\\/?/<workspace>/poiesis/poultry-house-and-run/dist/poultry-house-and-run.10d",
     "sha256": "f170ec3995a114288aded3cfbaab35b2c2dccd3ea733005f2f055d7838fc4a98"
   },
   "textures": {

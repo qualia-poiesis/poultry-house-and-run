@@ -148,7 +148,7 @@ design:CostShape a sh:NodeShape ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
 <https://qualia.poiesis.org/entities/poultry-house-and-run> poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/poultry-house-and-run#coop_roost_and_forage_run_socket> ;
-    poiesis:admitsBiosphereTwin <https://ecopunk.org/entity/taxa/gallus-gallus-domesticus> .
+    poiesis:admitsBiosphereTwin <https://ns.civics.au/eco-intent/entity/taxa/gallus-gallus-domesticus> .
 
 {
     ?enclosure poiesis:hasStockingSocket ?sock ;
