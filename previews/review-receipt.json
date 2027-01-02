@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 113408,
-    "path": "\\\\?\\C:\\github\\poiesis\\poultry-house-and-run\\dist\\poultry-house-and-run.10d",
+    "path": "poultry-house-and-run/dist/poultry-house-and-run.10d",
     "sha256": "69aa9ba861c54cd4f36906e38d5df4a2d3f6f9e80147a468e4bdfbca0e58d058"
   },
   "textures": {
     "asset_key": "outputs/poultry-house-and-run.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\poultry-house-and-run\\dist\\poultry-house-and-run.hmc",
+    "hmc_path": "poultry-house-and-run/dist/poultry-house-and-run.hmc",
     "hmc_sha256": "271066f2376111e2209e48b39a0f460689a00e1f86c08d2beaeb60adef9a4b28",
     "requested": 0,
     "resident": 0
