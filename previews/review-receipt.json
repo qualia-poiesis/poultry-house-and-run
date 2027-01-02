@@ -3,7 +3,7 @@
     "active_harmonic_order": 12,
     "bounds_max": [
       2.1500000953674316,
-      1.6299999952316284,
+      1.6268658638000488,
       1.4500000476837158
     ],
     "bounds_min": [
@@ -12,14 +12,14 @@
       -1.350000023841858
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 7.597225189208984,
+    "camera_distance": 7.595888137817383,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      0.8149999976158142,
+      0.8134329319000244,
       0.050000011920928955
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 7.597225189208984,
+    "requested_camera_distance": 7.595888137817383,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 336,
-    "vertex_count": 198,
+    "triangle_count": 576,
+    "vertex_count": 318,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 70400,
-    "path": "\\/?/<workspace>/poiesis/poultry-house-and-run/dist/poultry-house-and-run.10d",
-    "sha256": "f170ec3995a114288aded3cfbaab35b2c2dccd3ea733005f2f055d7838fc4a98"
+    "bytes": 113408,
+    "path": "\\\\?\\C:\\github\\poiesis\\poultry-house-and-run\\dist\\poultry-house-and-run.10d",
+    "sha256": "69aa9ba861c54cd4f36906e38d5df4a2d3f6f9e80147a468e4bdfbca0e58d058"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/poultry-house-and-run.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\poultry-house-and-run\\dist\\poultry-house-and-run.hmc",
+    "hmc_sha256": "271066f2376111e2209e48b39a0f460689a00e1f86c08d2beaeb60adef9a4b28",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 523345,
-      "camera_distance_applied": 7.597225189208984,
-      "camera_distance_requested": 7.597225189208984,
+      "bytes": 724545,
+      "camera_distance_applied": 7.595888137817383,
+      "camera_distance_requested": 7.595888137817383,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        0.8149999976158142,
+        0.8134329319000244,
         0.050000011920928955
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "35528d9c3fd17b5e15421d3501fcf85ee75117ba09fe5c192baf1bdc914aa00d",
-      "width": 2048
+      "height": 768,
+      "sha256": "7d21ea67ed66c8497628357fa6995dff8b61c4e20011f4c25c9a0a9e9249abe0",
+      "width": 768
     },
     {
-      "bytes": 256807,
-      "camera_distance_applied": 7.597225189208984,
-      "camera_distance_requested": 7.597225189208984,
+      "bytes": 694859,
+      "camera_distance_applied": 7.595888137817383,
+      "camera_distance_requested": 7.595888137817383,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.8149999976158142,
+        0.8134329319000244,
         0.050000011920928955
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "5a22c246ebb7d2b36afbdea51b14af904379fe2217560f95f009080f5b337684",
-      "width": 2048
+      "height": 768,
+      "sha256": "54b2c2f8583c3299de0c5cc2fe39e45f74766215bd7d907c28500501a5131e11",
+      "width": 768
     },
     {
-      "bytes": 311793,
-      "camera_distance_applied": 7.597225189208984,
-      "camera_distance_requested": 7.597225189208984,
+      "bytes": 693658,
+      "camera_distance_applied": 7.595888137817383,
+      "camera_distance_requested": 7.595888137817383,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.8149999976158142,
+        0.8134329319000244,
         0.050000011920928955
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "701687a5d4f8b2265f310600229c9b152171110d6dc3d0e07cbd291bef2ec441",
-      "width": 2048
+      "height": 768,
+      "sha256": "7d22fb24a69abdbf006113812c86cd70a08189b5945e0a39459c1874e98c0de7",
+      "width": 768
     }
   ]
 }
